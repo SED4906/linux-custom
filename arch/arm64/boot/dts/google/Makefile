@@ -4,4 +4,5 @@ dtb-$(CONFIG_ARCH_GOOGLE) += \
 	lga-blazer.dtb \
 	lga-frankel.dtb \
 	lga-mustang.dtb \
-	monaco-seluna.dtb
+	monaco-seluna.dtb \
+	google-helios-overlay.dtbo

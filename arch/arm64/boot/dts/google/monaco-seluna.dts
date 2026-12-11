@@ -29,7 +29,7 @@
 
 / {
 	model = "Pixel Watch 3";
-	compatible = "google,monaco-seluna", "qcom,monaco";
+	compatible = "google,seluna", "qcom,monaco";
 
 	#address-cells = <2>;
 	#size-cells = <2>;
